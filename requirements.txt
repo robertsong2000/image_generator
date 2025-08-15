@@ -1,0 +1,10 @@
+# 方舟SDK - 用于图像生成
+volcengine-python-sdk[ark]
+
+# 常用依赖
+requests>=2.31.0
+pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# 可选依赖 - 用于增强功能
+numpy>=1.24.0
